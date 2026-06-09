@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.ant-layout {
+  background: transparent !important;
+}
+
+.ant-layout-content {
+  background: #f0f2f5;
+  min-height: calc(100vh - 64px);
+  margin-left: 220px;
+  margin-top: 64px;
+}
+
+.element-fire {
+  color: #ff4d4f;
+}
+
+.element-ice {
+  color: #1890ff;
+}
+
+.element-lightning {
+  color: #faad14;
+}
+
+.element-earth {
+  color: #a0d911;
+}
+
+.element-wind {
+  color: #13c2c2;
+}
+
+.element-light {
+  color: #fadb14;
+}
+
+.element-dark {
+  color: #722ed1;
+}
+
+.element-arcane {
+  color: #eb2f96;
+}
+
+.rarity-common {
+  color: #666;
+  border-color: #d9d9d9;
+}
+
+.rarity-uncommon {
+  color: #52c41a;
+  border-color: #52c41a;
+}
+
+.rarity-rare {
+  color: #1890ff;
+  border-color: #1890ff;
+}
+
+.rarity-epic {
+  color: #722ed1;
+  border-color: #722ed1;
+}
+
+.rarity-legendary {
+  color: #fa8c16;
+  border-color: #fa8c16;
+}
+
+.rarity-mythic {
+  color: #eb2f96;
+  border-color: #eb2f96;
+  text-shadow: 0 0 10px rgba(235, 47, 150, 0.5);
+}
+
+.battle-timer {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 16px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.battle-timer.warning {
+  background: linear-gradient(90deg, #ff7875, #ff4d4f);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.question-card {
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.question-text {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border: 2px solid #d9d9d9;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #722ed1;
+  background: #f9f0ff;
+}
+
+.option-btn.correct {
+  border-color: #52c41a;
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.option-btn.wrong {
+  border-color: #ff4d4f;
+  background: #fff1f0;
+  color: #ff4d4f;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}
+
+.combo-display {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fa8c16;
+  margin: 16px 0;
+}
+
+.skill-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.skill-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.skill-speed {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.skill-interference {
+  background: linear-gradient(135deg, #ff4d4f, #f5222d);
+  color: white;
+}
+
+.skill-critical {
+  background: linear-gradient(135deg, #fa8c16, #faad14);
+  color: white;
+}
+
+.score-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.player-name {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.player-score {
+  font-size: 32px;
+  font-weight: bold;
+  color: #722ed1;
+}
+
+.player-stats {
+  font-size: 12px;
+  color: #666;
+  margin-top: 8px;
+}
+
+.glow-effect {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 5px #722ed1, 0 0 10px #722ed1;
+  }
+  to {
+    box-shadow: 0 0 10px #722ed1, 0 0 20px #722ed1, 0 0 30px #722ed1;
+  }
+}
+
+.card-hover {
+  transition: all 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(114, 46, 209, 0.2);
+}
+
+.book-cover {
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-cover::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.shelf-container {
+  background: #8b4513;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.shelf-title {
+  color: white;
+  font-weight: bold;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.books-on-shelf {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-height: 120px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.heatmap-cell {
+  padding: 12px;
+  text-align: center;
+  border-radius: 4px;
+  font-weight: bold;
+  color: white;
+}
