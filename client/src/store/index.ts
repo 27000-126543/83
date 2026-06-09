@@ -32,7 +32,7 @@ export const useAppStore = create<AppState>((set) => ({
     }
     set({ token });
   },
-  setActiveBattle: (activeBattle) => set({ activeBattle })),
+  setActiveBattle: (activeBattle) => set({ activeBattle }),
   addAnnouncement: (announcement) =>
     set((state) => ({
       announcements: [...state.announcements.slice(-19), announcement],

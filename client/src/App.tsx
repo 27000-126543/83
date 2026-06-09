@@ -1,7 +1,7 @@
 import { useEffect, useCallback } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { Layout, message } from 'antd';
-import { useAppStore } from './store';
+import { useStore } from './store';
 import { initSocket, getSocket, disconnectSocket } from './socket';
 import { authAPI } from './api';
 import LayoutComponent from './components/Layout';
@@ -9,14 +9,14 @@ import LoginPage from './pages/Login';
 import RegisterPage from './pages/Register';
 import DashboardPage from './pages/Dashboard';
 import LibraryPage from './pages/Library';
-import BooksPage from './pages/Books';
-import BattlePage from './pages/Battle';
-import TradePage from './pages/Trade';
-import GuildPage from './pages/Guild';
-import DailyPage from './pages/Daily';
-import LeaderboardPage from './pages/Leaderboard';
-import ReportPage from './pages/Report';
-import ProfilePage from './pages/Profile';
+import BooksPage from './pages/BooksPage';
+import BattlePage from './pages/BattlePage';
+import TradePage from './pages/TradePage';
+import GuildPage from './pages/GuildPage';
+import DailyPage from './pages/DailyPage';
+import LeaderboardPage from './pages/LeaderboardPage';
+import ReportPage from './pages/ReportPage';
+import ProfilePage from './pages/ProfilePage';
 
 const { Content } = Layout;
 

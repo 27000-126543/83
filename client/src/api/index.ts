@@ -134,7 +134,7 @@ export const leaderboardAPI = {
     client.get<LeaderboardEntry[]>('/leaderboard/libraries'),
   getUserRank: (type: string) => client.get(`/leaderboard/rank/${type}`),
   getTopPlayers: (limit?: number) =>
-    client.get<LeaderboardEntry[]>(`/leaderboard/top${limit ? `?limit=${limit}` : ''),
+    client.get<LeaderboardEntry[]>(`/leaderboard/top${limit ? `?limit=${limit}` : ''}`),
 };
 
 export const reportAPI = {
